@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "vesicle_triangulator"
+authors:
+  - family-names: Isom
+    given-names: Daniel G.
+    orcid: "https://orcid.org/0000-0001-5637-2370"
+    affiliation: "University of Miami, Miller School of Medicine"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/isomlab/vesicle_triangulator"

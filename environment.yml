@@ -1,0 +1,25 @@
+name: vesicle_triangulator
+# One-command install: Python, the app, and its dependencies.
+#
+#   # from the vesicle_triangulator folder:
+#   conda env create -f environment.yml
+#   conda activate vesicle_triangulator
+#   vesicle-triangulate-gui
+#
+# (The double-click launchers in launchers/ do this for you.)
+#
+# OpenCV comes from conda-forge here rather than pip, so the build matches the
+# environment's Python and ships its own libraries.
+channels:
+  - conda-forge
+dependencies:
+  - python >=3.9
+  - numpy
+  - opencv
+  - pillow
+  - pandas
+  - openpyxl
+  - matplotlib
+  - pip
+  - pip:
+      - -e . --no-deps   # this package -> the vesicle-triangulate / vesicle-triangulate-gui commands

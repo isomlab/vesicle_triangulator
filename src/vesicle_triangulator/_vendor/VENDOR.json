@@ -1,0 +1,10 @@
+{
+  "upstream": "IsomLabPrivate/pythonLibrary (private monorepo)",
+  "note": "convexHull3D_2_1 is the variant this tool imports; it differs substantially from the canonical convexHull3D_2_0 used elsewhere, so it is vendored as-is. These modules were never staged on the website, so the published copy of this tool could not run.",
+  "files": {
+    "compGeometry.py": "5dc1afc8cc34f92277018183fed3734e027c33859a04774bf2564c169e4a21c3",
+    "determinants.py": "5a0f0ad079193e7048a9c32f3e293a4c111a9c5d2b416abd2b7b15fa75bb67e9",
+    "convexHull3D_2_1.py": "56f86839a17ed7881b5c7cd0320cb1abdc866220e0139112eca8b5d29fdca090",
+    "pdbFile.py": "f63fdf26b475534d71e7c327d41bc07271bdf46f7f23a390c2c95234bef19038"
+  }
+}
