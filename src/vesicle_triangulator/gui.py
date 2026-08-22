@@ -24,6 +24,7 @@ class Data:
         self.mixed = False
 
 from openpyxl.utils import get_column_letter
+from . import __version__
 
 def _autofit_worksheet_columns(ws, min_width=8, max_width=50, padding=2):
     for col_idx, column_cells in enumerate(ws.iter_cols(), start=1):
@@ -42,7 +43,7 @@ def _autofit_worksheet_columns(ws, min_width=8, max_width=50, padding=2):
 class ImageTriangulatorApp(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("Vesicle Triangulator")
+        self.title(f"Vesicle Triangulator v{__version__}")
         self.geometry("1100x1100")
         self.minsize(1300, 1100)
 
